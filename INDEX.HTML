@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CAFÉSIMO | Coffee Shop</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header>
+  <a href="#" class="logo">CAFÉ<span>SIMO</span></a>
+
+  <nav>
+    <a href="#home">Accueil</a>
+    <a href="#products">Boutique</a>
+    <a href="#about">À propos</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <button class="cart-btn" onclick="toggleCart()">
+    🛒 Panier (<span id="cart-count">0</span>)
+  </button>
+</header>
+
+<section class="hero" id="home">
+  <div class="hero-content">
+    <p class="tag">LE GOÛT DU VRAI CAFÉ</p>
+    <h1>Un café d'exception,<br><span>un moment unique.</span></h1>
+    <p>Découvrez notre sélection de cafés premium pour des moments inoubliables.</p>
+    <a href="#products" class="main-btn">Découvrir nos produits →</a>
+  </div>
+</section>
+
+<section class="products" id="products">
+  <p class="tag">NOTRE COLLECTION</p>
+  <h2>Nos cafés préférés</h2>
+  <p class="subtitle">La qualité dans chaque tasse.</p>
+
+  <div class="product-grid">
+
+    <div class="product-card">
+      <img src="https://images.unsplash.com/photo-1559525839-b184a4d698c7?w=700" alt="Café Arabica">
+      <div class="product-info">
+        <h3>Café Arabica</h3>
+        <p>Un goût doux et raffiné.</p>
+        <strong>75 DH</strong>
+        <button onclick="addToCart('Café Arabica',75)">Ajouter au panier</button>
+      </div>
+    </div>
+
+    <div class="product-card">
+      <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=700" alt="Café Espresso">
+      <div class="product-info">
+        <h3>Café Espresso</h3>
+        <p>Intense et puissant.</p>
+        <strong>85 DH</strong>
+        <button onclick="addToCart('Café Espresso',85)">Ajouter au panier</button>
+      </div>
+    </div>
+
+    <div class="product-card">
+      <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=700" alt="Café Cappuccino">
+      <div class="product-info">
+        <h3>Café Cappuccino</h3>
+        <p>Crémeux et délicieux.</p>
+        <strong>65 DH</strong>
+        <button onclick="addToCart('Café Cappuccino',65)">Ajouter au panier</button>
+      </div>
+    </div>
+
+    <div class="product-card">
+      <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=700" alt="Café Premium">
+      <div class="product-info">
+        <h3>Café Premium</h3>
+        <p>Une expérience exceptionnelle.</p>
+        <strong>120 DH</strong>
+        <button onclick="addToCart('Café Premium',120)">Ajouter au panier</button>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div>
+    <p class="tag">NOTRE HISTOIRE</p>
+    <h2>Le café est notre passion.</h2>
+    <p>Chez CAFÉSIMO, nous sélectionnons des cafés de qualité pour vous offrir une expérience unique à chaque dégustation.</p>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <h2>Envie d'un bon café ?</h2>
+  <p>Contactez-nous pour passer votre commande.</p>
+  <a href="https://wa.me/212600000000" class="main-btn">Commander sur WhatsApp</a>
+</section>
+
+  <h2>CAFÉSIMO.</h2>
+  <p>© 2026 CAFÉSIMO - Tous droits réservés.</p>
+</footer>
+
+<div class="cart-panel" id="cart-panel">
+  <button class="close-cart" onclick="toggleCart()">✕</button>
+  <h2>Mon panier</h2>
+  <div id="cart-items"></div>
+  <h3>Total : <span id="cart-total">0</span> DH</h3>
+  <button class="order-btn" onclick="checkout()">Commander sur WhatsApp</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
